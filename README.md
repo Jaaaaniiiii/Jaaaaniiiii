@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Header Banner dengan Tema Sylus / Crimson -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a0508,100:8a0303&height=220&section=header&text=SYLUS%20ZONE&fontSize=52&fontColor=ffffff&fontAlignY=45&desc=Leader%20of%20Onychinus%20•%20Resonance%20Manipulator&descAlignY=68&descSize=16&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a0508,100:8a0303&height=220&section=header&text=ALERT%20ZONE&fontSize=52&fontColor=ffffff&fontAlignY=45&desc=Security%20of%20DevOps%20•%20Telco%20Engineer&descAlignY=68&descSize=16&descAlign=50" width="100%" />
 
   <br/><br/>
 

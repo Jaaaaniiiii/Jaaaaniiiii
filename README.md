@@ -1,12 +1,10 @@
 <div align="center">
-  <!-- Header Banner dengan Tema Sylus / Crimson -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a0508,100:8a0303&height=220&section=header&text=ALERT%20ZONE&fontSize=52&fontColor=ffffff&fontAlignY=45&desc=Security%20of%20DevOps%20•%20Telco%20Engineer&descAlignY=68&descSize=16&descAlign=50" width="100%" />
 
   <br/><br/>
 
-  <!-- Status / Tagline Khas Sylus -->
   <p>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=20&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=500&lines=Welcome+to+the+Forbidden+Zone.;I+don't+make+rules%2C+I+rewrite+them.;Resonance+Linked+with+Sylus.;What+are+you+willing+to+bet%3F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=20&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=500&lines=Welcome+to+the+Forbidden+Zone.;I+don't+make+rules%2C+I+rewrite+them.;Resonance+Linked+with+Me.;What+are+you+willing+to+bet%3F" alt="Typing SVG" />
   </p>
 
   <!-- Profil Badges -->
@@ -23,7 +21,7 @@
 
 ```yaml
 Subject      : Jani
-Role         : Full-stack Developer / Code Mercenary
+Role         : Developer / Security
 Vibe         : N109
 Weapon       : Keyboard & Pure Dark Aesthetics
 Current Mood : "Everything has a price. What's yours?"

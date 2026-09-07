@@ -3,15 +3,11 @@
 
   <br/><br/>
 
-  <p>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=20&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=500&lines=Welcome+to+the+Forbidden+Zone.;I+don't+make+rules%2C+I+rewrite+them.;Resonance+Linked+with+Me.;What+are+you+willing+to+bet%3F" alt="Typing SVG" />
-  </p>
-
   <!-- Profil Badges -->
   <p>
-    <img src="https://img.shields.io/badge/AFFILIATION-ONYCHINUS-8a0303?style=for-the-badge&logo=shield&logoColor=white" />
+    <img src="https://img.shields.io/badge/AFFILIATION-N109-8a0303?style=for-the-badge&logo=shield&logoColor=white" />
     <img src="https://img.shields.io/badge/STATUS-DANGEROUS-000000?style=for-the-badge&logo=radar&logoColor=red" />
-    <img src="https://img.shields.io/badge/EVOL-ENERGY_MANIPULATION-5c0202?style=for-the-badge&logo=target&logoColor=white" />
+    <img src="https://img.shields.io/badge/EVOL-▮▮▮▮▮-5c0202?style=for-the-badge&logo=target&logoColor=white" />
   </p>
 </div>
 

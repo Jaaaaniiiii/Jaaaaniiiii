@@ -2,22 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a0508,100:8a0303&height=220&section=header&text=ALERT%20ZONE&fontSize=52&fontColor=ffffff&fontAlignY=45&desc=Security%20•%20DevOps%20•%20Telco%20Engineer&descAlignY=68&descSize=16&descAlign=50" width="100%" />
 
   <br/><br/>
-
-  <!-- Profil Badges -->
-  <p>
-    <img src="https://img.shields.io/badge/AFFILIATION-N109-8a0303?style=for-the-badge&logo=shield&logoColor=white" />
-    <img src="https://img.shields.io/badge/STATUS-DANGEROUS-000000?style=for-the-badge&logo=radar&logoColor=red" />
-    <img src="https://img.shields.io/badge/EVOL-▮▮▮▮▮-5c0202?style=for-the-badge&logo=target&logoColor=white" />
-  </p>
 </div>
 
 <hr style="border: 1px solid #8a0303;" />
-
-### 🍷 `01 // ARCHIVE: IDENTITY & DOSSIER`
-
-```yaml
-Subject      : Jani
-Role         : Developer / Security
-Vibe         : N109
-Weapon       : Keyboard & Pure Dark Aesthetics
-Current Mood : "Everything has a price. What's yours?"
